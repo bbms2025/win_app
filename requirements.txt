@@ -1,0 +1,15 @@
+# Requirements for FileBrowser app
+# Runtime dependencies (install inside the virtual environment):
+google-genai
+google-generativeai
+requests
+PyPDF2
+python-docx
+openpyxl
+
+# Optional / helpful packages
+certifi
+google-auth
+
+# Dev / build tools (install only for packaging/testing):
+pyinstaller

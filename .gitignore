@@ -1,0 +1,21 @@
+# Byte-compiled
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtualenv
+venv/
+env/
+.env
+
+# PyInstaller / build artifacts
+build/
+dist/
+*.spec
+localpycs/
+FileBrowser/
+*.exe
+
+# IDE/editor
+.vscode/
+.idea/
